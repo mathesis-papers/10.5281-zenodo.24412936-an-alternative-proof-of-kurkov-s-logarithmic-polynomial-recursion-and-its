@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "kurkov-a263634-log-polynomials",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/kurkov-a263634-log-polynomials",
-  "site_url": "https://papers.trureturing.org/kurkov-a263634-log-polynomials/",
   "doi": "10.5281/zenodo.24412937",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/kurkov-a263634-log-polynomials",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/kurkov-a263634-log-polynomials/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "kurkov-a263634-log-polynomials"
 }
