@@ -21,9 +21,9 @@
   "sha256": {
     "CHANGELOG.md": "0a20c46a0a760934d660eda67f050875342080f4465da506f605bbdb0a43d190",
     "CITATION.cff": "72bf5ef0709cb27b232c9a9e075e6cc8ce3bb935bd0f2c0ca94b1492aa6c062a",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "0628c558c108a523d8e20f7fa53a7b26fcc287ad6f134a11ee547720715ea734",
+    "README.md": "61eaa838c0b83ba164cb23cc3a6f7582786a6be131abe7d60b59b1319d02bcce",
     "formalization/nodes.json": "f348f17d0e8505247702dd131c0fbaf0f81be2f683a0806c35a9e1be2145dd78",
     "manuscript/kurkov-logarithmic-polynomials/README.md": "8f9bd4c7939280d23d2ff078ae654f0c743a1708fc6c8fd406cc9d1b18441969",
     "manuscript/kurkov-logarithmic-polynomials/metadata.json": "be35f6d91a5be53d991f4b4d38e098a99c0bcf8e4a3ca947e37f0c94988d51ee",
@@ -36,5 +36,5 @@
     "paper.pdf": "0f33209f73120e56f29fde57ba084c81b72251daab83932100276532f8e95666",
     "source.archive": "6e9af6eea9f7424e9293a59d7bce6d86285806c7fd2fb415e6877506ded4d0f7"
   },
-  "snapshot_identity": "c35ddd3b6b958b3bebfffd2c047263470188e5c6475ba307a50477bebacac1d1"
+  "snapshot_identity": "7702925873773dfb644c42596367de10ecaaa97c402e1540e231dab5c89a8982"
 }
